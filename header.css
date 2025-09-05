@@ -1,0 +1,139 @@
+/* code for header part*/
+
+body {
+
+
+    background-image: url('back.jpg');
+    background-size: cover;
+
+
+}
+
+header {
+    color: aqua;
+    top: 1px;
+    height: 145px;
+
+}
+
+
+#first {
+
+    display: inline-block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: auto;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+
+
+
+}
+
+#first div {
+    font-weight: bold;
+}
+
+.image {
+    display: block;
+    margin: auto;
+    border-radius: 70px;
+    width: 70px;
+}
+
+#mid {
+    display: inline-block;
+    position: fixed;
+    top: 0px;
+    left: 322px;
+    width: 600px;
+
+    padding: 11px 14px;
+
+}
+
+#mid li {
+    display: inline-block;
+    list-style: none;
+    text-decoration: none;
+}
+
+#mid a {
+    display: block;
+    padding: 5px 15px;
+    margin: 0px 19px;
+    background-color: rgb(225, 201, 201);
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+#mid a:hover {
+    background-color: brown;
+    color: rgb(11, 10, 10);
+    text-decoration: underline;
+}
+
+#last {
+
+    display: inline-block;
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    padding: 11px 14px;
+
+}
+
+.btn {
+    margin: 18px 7px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: aqua;
+}
+
+/* code for main part*/
+
+.main input {
+    display: block;
+    border: 2px solid beige;
+    margin: 10px auto;
+    padding: 0px 10px;
+
+
+}
+
+.main input:hover {
+    color: blueviolet;
+    background-color: rgb(52, 52, 122);
+}
+
+.main {
+    display: inline-block;
+    border: 2px solid beige;
+    border-radius: 10px;
+    color: aqua;
+    margin: 50px 100px;
+    padding: 10px 10px;
+}
+
+.main h3 {
+    margin: 10px 10px;
+    padding: 10px 10px;
+
+
+}
+
+.btnn {
+    margin: auto;
+    padding: 12px 73px;
+    display: block;
+    border-radius: 100px;
+}
+
+.btnn:hover {
+    background-color: brown;
+    color: black;
+    cursor: pointer;
+
+}
